@@ -1,7 +1,6 @@
 # eval-harness-mini
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-eval-harness-mini)](https://pypi.org/project/trysac-eval-harness-mini/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-eval-harness-mini)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u031-eval-harness-mini/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u031-eval-harness-mini/actions/workflows/ci.yml)
 
 Minimal evaluation harness: golden JSONL datasets, built-in scorers, CI pass thresholds, a stable JSON report and an opt-in pytest plugin
@@ -12,10 +11,12 @@ Teams shipping LLM features need a regression check in CI, but full evaluation p
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-eval-harness-mini
+pip install "git+https://github.com/Trysac/u031-eval-harness-mini"
 # or
-uv add trysac-eval-harness-mini
+uv add "git+https://github.com/Trysac/u031-eval-harness-mini"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
