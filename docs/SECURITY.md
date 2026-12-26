@@ -17,7 +17,7 @@ Not defended:
 - **Code execution via `--target`**: the CLI imports `module:function` and runs it. This is equivalent to running the code directly, like pytest. Use only trusted code.
 - **Hostile scorer or target code**: exceptions from scorers propagate unchanged; a target that loops forever or exhausts memory is not interrupted.
 - **Untrusted datasets within the limits**: a dataset under the size limits is fully loaded into memory.
-- **Supply chain of the package and CI**: mitigated only by the project process (no runtime dependencies, Dependabot, pinned actions, gitleaks); not enforced by the code.
+- **Supply chain of the package and CI**: mitigated only by the project process (no runtime dependencies, pinned actions, gitleaks); not enforced by the code.
 
 To report a vulnerability, see [SECURITY.md](../SECURITY.md).
 
